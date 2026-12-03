@@ -1,0 +1,19 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and workspace settings
+.vscode/
+*.sublime-workspace
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Logs and system files
+*.log
+*.cache
